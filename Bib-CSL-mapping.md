@@ -10,7 +10,7 @@
 
 Bib|CSL|Notes
 -|-|-
-`@article`|`article`|May also be `article-journal`, `article-magazine` or `article-newspaper` depending upon the field `entrysubtype`.
+`@article`|`article-journal`|May also be `article-magazine` or `article-newspaper` depending upon the field `entrysubtype`.
 `@artwork`|`graphic`|
 `@audio`|`song`|CSL's `song` can be used for any audio recording (not only music).
 `@bibnote`|-|Not supported.
@@ -18,6 +18,7 @@ Bib|CSL|Notes
 `@bookinbook`|`chapter`|
 `@booklet`|`pamphlet`|
 `@collection`|`book`|
+`@comment`|-|Special entry type for Scribe compatibility
 `@commentary`|-|Not supported.
 `@conference`|`paper-conference`|Alias for `@inproceedings`.
 `@dataset`|`dataset`|
@@ -33,7 +34,7 @@ Bib|CSL|Notes
 `@letter`|`personal_communication`|
 `@manual`|`report`|
 `@mastersthesis`|`thesis`|Alias for `@thesis`.
-`@misc`|`article`|Use `article` as default generic type.
+`@misc`|-|Will be mapped to `document` in CSL v1.0.2.
 `@movie`|`motion_picture`|
 `@music`|`song`|
 `@mvbook`|`book`|
@@ -42,16 +43,18 @@ Bib|CSL|Notes
 `@mvreference`|`book`|
 `@online`|`webpage`|
 `@patent`|`patent`|
-`@performance`|`performance`|
-`@periodical`|`periodical`|
+`@performance`|-|Will be mapped to `performance` in CSL v1.0.2.
+`@periodical`|`book`|Will be mapped to `periodical` in CSL v1.0.2.
 `@phdthesis`|`thesis`|Alias for `@thesis`.
+`@preamble`|-|Special entry type for inserting commands or text in the bbl
 `@proceedings`|`book`|
 `@reference`|`book`|
 `@report`|`report`|
 `@review`|`review`|"A more specific variant of the `@article` type"
 `@set`|-|Not supported.
-`@software`|`software`|
-`@standard`|`standard`|
+`@software`|`article`|Will be mapped to `software` in CSL v1.0.2.
+`@standard`|`book`|Will be mapped to `standard` in CSL v1.0.2.
+`@string`|-|Special entry type for defining abbreviations
 `@suppbook`|`chapter`|lossy mapping; "Supplemental material in a `@book`. This type is closely related to the @inbook entry type. While `@inbook` is primarily intended for a part of a book with its own title (e. g., a single essay in a collection of essays by the same author), this type is provided for elements such as prefaces, introductions, forewords, afterwords, etc. which often have a generic title only. Style guides may require such items to be formatted differently from other `@inbook` items."
 `@suppcollection`|`chapter`|lossy mapping; see `suppbook`
 `@suppperiodical`|`article`|see `article`
@@ -69,7 +72,7 @@ Bib|CSL|Notes
 -|-|-
 `@abstract`|`abstract`|
 `@addendum`|-|Not supported.
-`@address`|-|Alias for `location`.
+`@address`|`publisher-place`|Alias for `location`.
 `@afterword`|-|Not supported.
 `@annotation`|-|
 `@annotator`|-|
@@ -93,18 +96,18 @@ Bib|CSL|Notes
 `@eid`|-|
 `@entryset`|-|Not supported.
 `@entrysubtype`|-|Not supported.
-`@eprint`|-|
+`@eprint`|-|Mapped to `PMID` if `eprinttype` is "PubMed".
 `@eprintclass`|-|
 `@eprinttype`|-|
-`@eventdate`|-|
-`@eventtitle`|-|
+`@eventdate`|`event-date`|
+`@eventtitle`|`event`|Will be mapped to `event-title` in CSL v1.0.2.
 `@eventtitleaddon`|-|
 `@execute`|-|Not supported.
 `@file`|-|
 `@foreword`|-|
 `@gender`|-|Not supported.
 `@holder`|-|
-`@howpublished`|-|Not supported.
+`@howpublished`|-|Check if a URL is contained.
 `@hyphenation`|-|Alias for `langid`.
 `@ids`|-|
 `@indexsorttitle`|-|Not supported.
@@ -112,10 +115,10 @@ Bib|CSL|Notes
 `@institution`|`publisher`|
 `@introduction`|-|
 `@isan`|-|
-`@isbn`|-|
+`@isbn`|`ISBN`|
 `@ismn`|-|
 `@isrn`|-|
-`@issn`|-|
+`@issn`|`ISSN`|
 `@issue`|`issue`|
 `@issuesubtitle`|-|
 `@issuetitle`|-|
@@ -132,16 +135,16 @@ Bib|CSL|Notes
 `@langidopts`|-|
 `@language`|`language`|
 `@library`|-|
-`@location`|-|
+`@location`|`publisher-place`|
 `@mainsubtitle`|-|
 `@maintitle`|-|
 `@maintitleaddon`|-|
-`@month`|-|Part of `issued` date
+`@month`|-|Used only when `date` is empty.
 `@note`|`note`|
-`@number`|`issue`|It is mapped to `issue` in `@ariticle` but to `number` in `@patent` or `@report`.
+`@number`|`number`|It is mapped to `issue` in `@ariticle` but to `number` in `@patent` or `@report`.
 `@options`|-|Not supported.
 `@organization`|`publisher`|It is mapped to `author` (in `institution` property) if possible.
-`@origdate`|-|
+`@origdate`|`original-date`|
 `@origlanguage`|-|
 `@origlocation`|-|
 `@origpublisher`|-|
@@ -149,7 +152,7 @@ Bib|CSL|Notes
 `@pages`|`page`|
 `@pagetotal`|`number-of-pages`|
 `@pagination`|-|
-`@part`|`part`|
+`@part`|-|Will be mapped to `part` in CSL v1.0.2.
 `@pdf`|-|Alias for `file`.
 `@presort`|-|Not supported.
 `@primaryclass`|-|Alias for `eprintclass`.
@@ -179,12 +182,12 @@ Bib|CSL|Notes
 `@titleaddon`|-|
 `@translator`|`translator`|
 `@type`|`genre`|
-`@url`|-|
-`@urldate`|-|
-`@venue`|-|
+`@url`|`URL`|
+`@urldate`|`accessed`|
+`@venue`|`event-place`|
 `@version`|`version`|
 `@volume`|`volume`|
 `@volumes`|`number-of-volumes`|
 `@xdata`|-|inherits fields from other items.
 `@xref`|-|Establishes a parent-child relationship in biblatex, but without inheriting data => no need to parse this.
-`@year`|`issued`|
+`@year`|-|Used only when `date` is empty.
