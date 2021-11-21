@@ -146,9 +146,9 @@ Bib|CSL|Notes
 `organization`|`publisher`|It is mapped to `author` (in `institution` property) if possible.
 `origdate`|`original-date`|
 `origlanguage`|-|
-`origlocation`|-|
-`origpublisher`|-|
-`origtitle`|-|
+`origlocation`|`original-publisher-place`|
+`origpublisher`|`original-publisher`|
+`origtitle`|`original-title`|
 `pages`|`page`|
 `pagetotal`|`number-of-pages`|
 `pagination`|-|
