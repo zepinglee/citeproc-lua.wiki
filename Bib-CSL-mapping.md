@@ -30,7 +30,7 @@ Bib|CSL|Notes
 `@inreference`|`entry`|May also be `entry`, `entry-dictionary` or `entry-encyclopedia`.
 `@jurisdiction`|-|"Court decisions, court recordings, and similar things."
 `@legal`|`treaty`|"Legal documents such as treaties."
-`@legislation`|`legislation`|"Laws, bills, legislative proposals, and similar things." The `bill` in CSL is used for a proposed piece of legislation.
+`@legislation`|`legislation`|"Laws, bills, legislative proposals, and similar things." May also be `bill`
 `@letter`|`personal_communication`|
 `@manual`|`report`|
 `@mastersthesis`|`thesis`|Alias for `@thesis`.
