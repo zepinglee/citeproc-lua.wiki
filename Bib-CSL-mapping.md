@@ -77,7 +77,7 @@ Bib|CSL|Notes
 `@annotation`|-|
 `@annotator`|-|
 `@annote`|-|Alias for `annotation`.
-`@archiveprefix`|-|Alias for `eprinttype`.
+`@archiveprefix`|`archive`|Alias for `eprinttype`.
 `@author`|`author`|
 `@authortype`|-|
 `@bookauthor`|`container-author`|
@@ -98,7 +98,7 @@ Bib|CSL|Notes
 `@entrysubtype`|-|Not supported.
 `@eprint`|-|Mapped to `PMID` if `eprinttype` is "PubMed".
 `@eprintclass`|-|
-`@eprinttype`|-|
+`@eprinttype`|`archive`|
 `@eventdate`|`event-date`|
 `@eventtitle`|`event`|Will be mapped to `event-title` in CSL v1.0.2.
 `@eventtitleaddon`|-|
@@ -152,7 +152,7 @@ Bib|CSL|Notes
 `@pages`|`page`|
 `@pagetotal`|`number-of-pages`|
 `@pagination`|-|
-`@part`|-|Will be mapped to `part` in CSL v1.0.2.
+`@part`|`part`|
 `@pdf`|-|Alias for `file`.
 `@presort`|-|Not supported.
 `@primaryclass`|-|Alias for `eprintclass`.
@@ -169,9 +169,9 @@ Bib|CSL|Notes
 `@shorteditor`|-|
 `@shorthand`|-|Not supported.
 `@shorthandintro`|-|Not supported.
-`@shortjournal`|-|
+`@shortjournal`|`container-title-short`|
 `@shortseries`|-|
-`@shorttitle`|-|
+`@shorttitle`|`title-short`|
 `@sortkey`|-|Not supported.
 `@sortname`|-|Not supported.
 `@sortshorthand`|-|Not supported.
