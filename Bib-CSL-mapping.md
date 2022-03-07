@@ -1,5 +1,8 @@
 ## References
 
+- [CSL Specification](https://docs.citationstyles.org/en/stable/specification.html#appendix-iii-types)
+- [BibTeX documentation](http://mirrors.ctan.org/biblio/bibtex/base/btxdoc.pdf)
+- [BibLaTeX documentation](http://mirrors.ctan.org/macros/latex/contrib/biblatex/doc/biblatex.pdf)
 - [andras-simonyi/citeproc-el: wiki/BibLaTeX-CSL-mapping](https://github.com/andras-simonyi/citeproc-el/wiki/BibLaTeX-CSL-mapping)
 - [jgm/pandoc: src/Text/Pandoc/Citeproc/BibTeX.hs](https://github.com/jgm/pandoc/blob/master/src/Text/Pandoc/Citeproc/BibTeX.hs)
 - [citation-js/bibtex-mappings: biblatex/output/types.json](https://github.com/citation-js/bibtex-mappings/blob/main/biblatex/output/types.json)
