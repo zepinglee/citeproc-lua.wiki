@@ -1,5 +1,5 @@
 The following tables are mappings from standard entry types and fileds of Bib(La)TeX to CSL variables.
-The full list is in [`tools/citeproc-bibtex-data.json`](https://github.com/zepinglee/citeproc-lua/blob/main/tools/citeproc-bibtex-data.json) which is collected from all BibTeX styles (`.bst`) and BibLaTeX data models (`.dbx`) in TeX Live.
+The full list is in [`tools/citeproc-bibtex-data.json`](https://github.com/zepinglee/citeproc-lua/blob/main/tools/citeproc-bibtex-data.json) which is collected from all BibTeX styles (`.bst`) and BibLaTeX data models (`.dbx`) in TeX Live with the Python script [`tools/update-bibtex-data.py`](https://github.com/zepinglee/citeproc-lua/blob/main/tools/update-bibtex-data.py).
 
 ## Item Types
 
